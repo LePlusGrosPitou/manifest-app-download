@@ -1,10 +1,12 @@
-# Manifest for Android (test version 1.5)
+# Manifest for Android (test version 1.6)
 
 **[Download Manifest.apk](https://github.com/LePlusGrosPitou/manifest-app-download/raw/main/Manifest.apk)**
 
 For Android phones and tablets with Android 7 or newer. It doesn't run on iPhones.
 
-**New in 1.5:** a new look for your affirmation and the part about your card, with a colour for each phase. Both show by themselves on your first 3 days with a card. After that, they show once you give your first name and email.
+**This is the version meant for Google Play.** It's simple: one card a day, its affirmation, and a daily reminder if you'd like one. Everything is open to everyone, and nothing you do in it leaves your phone.
+
+**New in 1.6:** the affirmation shows every day. Draw again on the same day, and the app tells you to come back tomorrow, with a link to set a reminder. The first name and email step, "More about this card" and the testing links are not in this version.
 
 ## Install it
 
@@ -12,17 +14,17 @@ For Android phones and tablets with Android 7 or newer. It doesn't run on iPhone
 2. Open the download. If Android asks, allow your browser to install apps, then go back.
 3. Tap **Install**. Your phone may warn that it doesn't know the developer, because this test version isn't from an app store.
 
-If you already have Manifest, install this one over it. Your cards are kept. From version 1.2, the app tells you when a newer version is out.
+If you already have Manifest, install this one over it. Your card is kept.
+
+This version doesn't tell you when a newer one is out. For a later test version, come back to this page.
 
 ## What to try
 
-- Draw a card, then close the app and open it again. The same card should be there.
-- Turn off the internet and draw a card.
+- Draw a card. If you already drew one today, that card shows, and you can draw the next one tomorrow.
+- Close the app and open it again. The same card should be there.
+- Tap **Draw my card** again. It should say "You got one card today. Come back tomorrow."
 - Tap **Share this card**.
 - Tap **Remind me daily to pick my next card** under the card, choose a time and turn it on. It can come up to an hour after your time, and only on a day you haven't drawn your card yet.
+- Turn off the internet and open the app. Everything should work the same.
 - Turn on dark mode on your phone, and check that the cards stay light and easy to read.
-- Read **More about** your card, right under it. Most cards say "This is only test data" for now.
-- At the bottom, under **Prototype tools**, tap **Preview as subscriber** until it says "after 3 days, no email". Then tap **provide your first name and email** under the card. This is a test: both stay on your phone, and nothing is sent.
-- Tap **Reset today's draw** to draw a new card without waiting for tomorrow.
-
-The "Prototype tools" at the bottom of the app are for testing.
+- Open **Privacy policy** at the bottom, then go back.
