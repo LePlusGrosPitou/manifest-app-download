@@ -1,12 +1,12 @@
-# Manifest for Android (test version 1.6)
+# Manifest for Android (test version 1.7)
 
 **[Download Manifest.apk](https://github.com/LePlusGrosPitou/manifest-app-download/raw/main/Manifest.apk)**
 
 For Android phones and tablets with Android 7 or newer. It doesn't run on iPhones.
 
-**This is the version meant for Google Play.** It's simple: one card a day, its affirmation, and a daily reminder if you'd like one. Everything is open to everyone, and nothing leaves your phone unless you share a card.
+**This is the version meant for Google Play.** It's simple: one card a day, its affirmation, more about your card, and a daily reminder if you'd like one. Everything is open to everyone, and nothing leaves your phone unless you share a card.
 
-**New in 1.6:** the affirmation shows every day. Draw again on the same day, and the app tells you to come back tomorrow, with a link to set a reminder. The first name and email step, "More about this card" and the testing links are not in this version.
+**New in 1.7:** every one of the 42 cards now has its own words under the affirmation: Core Meaning, The Message, Practical Guidance and Reflection. "You got one card today. Come back tomorrow." closes the page, and once you've drawn, the button at the top says "See today's card".
 
 ## Install it
 
@@ -22,8 +22,9 @@ This version doesn't tell you when a newer one is out. For a later test version,
 
 - Draw a card. If you already drew one today, that card shows, and you can draw the next one tomorrow.
 - Close the app and open it again. The same card should be there.
-- Tap **Draw my card** again. It should say "You got one card today. Come back tomorrow."
-- Tap **Share this card**.
+- Scroll down past the affirmation and read **More about** your card. At the end, it should say "You got one card today. Come back tomorrow."
+- Go back to the top and tap **See today's card**. It should take you down to your card.
+- Tap **Share this card**. The link that goes with the picture leads to this page.
 - Tap **Remind me daily to pick my next card** under the card, choose a time and turn it on. It can come up to an hour after your time, and only on a day you haven't drawn your card yet.
 - Turn off the internet and open the app. Everything should work the same.
 - Turn on dark mode on your phone, and check that the cards stay light and easy to read.
