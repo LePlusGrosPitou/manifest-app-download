@@ -4,7 +4,7 @@
 
 For Android phones and tablets with Android 7 or newer. It doesn't run on iPhones.
 
-**This is the version meant for Google Play.** It's simple: one card a day, its affirmation, and a daily reminder if you'd like one. Everything is open to everyone, and nothing you do in it leaves your phone.
+**This is the version meant for Google Play.** It's simple: one card a day, its affirmation, and a daily reminder if you'd like one. Everything is open to everyone, and nothing leaves your phone unless you share a card.
 
 **New in 1.6:** the affirmation shows every day. Draw again on the same day, and the app tells you to come back tomorrow, with a link to set a reminder. The first name and email step, "More about this card" and the testing links are not in this version.
 
