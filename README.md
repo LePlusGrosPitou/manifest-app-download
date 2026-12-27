@@ -1,10 +1,10 @@
-# Manifest for Android (test version 1.3)
+# Manifest for Android (test version 1.4)
 
 **[Download Manifest.apk](https://github.com/LePlusGrosPitou/manifest-app-download/raw/main/Manifest.apk)**
 
 For Android phones and tablets with Android 7 or newer. It doesn't run on iPhones.
 
-**New in 1.3:** a daily reminder. Draw your card, tap **Remind me daily to pick my next card** under it, and choose a time.
+**New in 1.4:** more about each card, right under it. It shows by itself on your first 3 days with a card, and then asks for your first name and email. The three cards and the "What are you manifesting?" box are gone from the app.
 
 ## Install it
 
@@ -21,6 +21,8 @@ If you already have Manifest, install this one over it. Your cards are kept. Fro
 - Tap **Share this card**.
 - Tap **Remind me daily to pick my next card** under the card, choose a time and turn it on. It can come up to an hour after your time, and only on a day you haven't drawn your card yet.
 - Turn on dark mode on your phone, and check that the cards stay light and easy to read.
-- Tap **Get 3 cards a day**. The sign-up page says "Coming soon" for now, and its button opens the three cards.
+- Read **More about** your card, right under it. Most cards say "This is only test data" for now.
+- At the bottom, under **Prototype tools**, tap **Preview as subscriber** until it says "after 3 days, no email". Then tap **Add your first name and email** under the card. This is a test: both stay on your phone, and nothing is sent.
+- Tap **Reset today's draw** to draw a new card without waiting for tomorrow.
 
 The "Prototype tools" at the bottom of the app are for testing.
